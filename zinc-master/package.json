@@ -1,0 +1,21 @@
+{
+  "name": "zinc-master",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zinc Master / Çinko Ustası – hot-dip galvanizing simulation core, TR/EN localization and kettle-dip prototype",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/demo/cli.ts",
+    "demo:tr": "node src/demo/cli.ts --lang=tr",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "build:web": "esbuild src/web/main.ts --bundle --format=esm --target=es2022 --outfile=web/app.js --legal-comments=none",
+    "serve": "python3 -m http.server 8080 --directory web"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "typescript": "5.8.3",
+    "@types/node": "22.10.2"
+  }
+}

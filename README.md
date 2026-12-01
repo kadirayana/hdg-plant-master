@@ -53,3 +53,7 @@ Sonra tarayıcıda `http://localhost:8000` adresini açın.
 | `ui.js` | Uzman mod ekranları, izometrik görünüm, olay yönetimi |
 
 Oyun ilerlemesi tarayıcının `localStorage` alanına otomatik kaydedilir.
+
+## Zinc Master (yeni nesil başlangıç kiti)
+
+`zinc-master/` klasörü, iki dilli (EN/TR) yeni oyunun motor bağımsız TypeScript simülasyon çekirdeğini, yerelleştirme sistemini, kazan daldırma prototipini ve tasarım dokümanını içerir. Ayrıntılar: [zinc-master/README.md](zinc-master/README.md), [zinc-master/docs/DESIGN.md](zinc-master/docs/DESIGN.md).
